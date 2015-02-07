@@ -1,5 +1,7 @@
 The SoftEtherVPN install is unattended with the exception of creating a user.
+OS architecture will automatically be detected, and the appropriate files will be downloaded. 
 It will be setup using local bridge. We'll create one user and open the following ports:
+
 
 - 1194
 - 1701
