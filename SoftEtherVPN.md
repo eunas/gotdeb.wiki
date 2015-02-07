@@ -20,5 +20,8 @@ Don't worry if you see the following during install.
 `tap_soft: ERROR while getting interface flags: No such device`<br />
 It's normal and will be corrected after the install is finished.
 
+_Note:_ This will also work on a NAT VPS, just specify a custom port in your range.
+You'll only be able to connect with the SoftEtherVPN client.
+
 _Special thanks to:_
 _jhenkens & Lincoln Lee_
