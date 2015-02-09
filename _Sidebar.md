@@ -1,4 +1,5 @@
 * [[Home|Home]]
 * [[SoftEtherVPN|SoftEtherVPN]]
+* [[Xfce & X2Go|Remote-Desktop]]
 * [[System Management|System-Management]]
  * [[Secure System|Secure-System]]
