@@ -1,6 +1,6 @@
 The SoftEtherVPN install is unattended with the exception of creating a user.
 OS architecture will automatically be detected, and the appropriate files will be downloaded. 
-It will be setup using local bridge. We'll create one user and open the following ports:
+You can choose between SecureNAT or Local Bridge*. We'll create one user and open the following ports:
 
 
 - 1194
@@ -22,6 +22,8 @@ It's normal and will be corrected after the install is finished.
 
 _Note:_ This will also work on a NAT VPS, just specify a custom port in your range.
 You'll only be able to connect with the SoftEtherVPN client.
+
+If you choose Local Bridge and TUN/TAP is disbled, SecureNAT will be used instead.
 
 _Special thanks to:_
 _jhenkens & Lincoln Lee_
