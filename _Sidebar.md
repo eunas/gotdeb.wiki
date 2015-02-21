@@ -2,5 +2,6 @@
 * [[phpMyAdmin|phpMyAdmin]]
 * [[SoftEtherVPN|SoftEtherVPN]]
 * [[Xfce & X2Go|Remote-Desktop]]
+* [[Observium|Observium]]
 * [[System Management|System-Management]]
  * [[Secure System|Secure-System]]
