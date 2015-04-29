@@ -1,0 +1,21 @@
+PHP-FPM can be installed with either lighttpd or nginx.
+
+- On Debian 7.x the latest version from the dotdeb 5.6 repo will be used.
+- On Debian 8 the latest version from the official repo will be used.
+
+Changes in php.ini
+
+- upload_max_filesize = 128M
+- post_max_size = 128M
+- cgi.fix_pathinfo=0
+
+PHP modules installed
+
+- php5-fpm 
+- php5-common 
+- php5-mysqlnd 
+- php5-sqlite 
+- php5-mcrypt 
+- php5-curl 
+- php5-cli 
+- php5-gd
