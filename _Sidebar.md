@@ -1,6 +1,7 @@
 * [[Home|Home]]
 * [[phpMyAdmin|phpMyAdmin]]
 * [[SoftEtherVPN|SoftEtherVPN]]
+* [[Plex Media Server|plexmediaserver]]
 * [[Xfce & X2Go|Remote-Desktop]]
 * [[Observium|Observium]]
 * [[System Management|System-Management]]
