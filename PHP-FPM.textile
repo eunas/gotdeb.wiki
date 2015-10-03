@@ -1,4 +1,4 @@
-PHP-FPM can be installed with either lighttpd or nginx.
+PHP-FPM 5
 
 - On Debian 7.x the latest version from the dotdeb 5.6 repo will be used.
 - On Debian 8 the latest version from the official repo will be used.
@@ -19,3 +19,13 @@ PHP modules installed
 - php5-curl 
 - php5-cli 
 - php5-gd
+
+PHP-FPM 7
+
+- PHP 7 can only be installed on Debian 8
+
+HHVM
+
+- HHVM only support 64 bit OS
+
+
