@@ -1,2 +1,1 @@
-### Welcome to the essentials wiki!
-Coming soon.
+### Welcome to the GotDeb wiki!
