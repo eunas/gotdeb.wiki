@@ -1,1 +1,1 @@
-Essentials by EUNas.net
+©Gotdeb
