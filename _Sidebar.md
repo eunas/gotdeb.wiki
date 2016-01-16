@@ -1,5 +1,6 @@
 * [[Home|Home]]
 * [[nginx|Nginx]]
+ * [[Let's Encrypt|lets-encrypt]]
 * [[phpMyAdmin|phpMyAdmin]]
 * [[SoftEtherVPN|SoftEtherVPN]]
 * [[Plex Media Server|plexmediaserver]]
