@@ -1,4 +1,3 @@
-**Upcoming feature.<br />This will be implemented in version 1.6.2**<br /><br />
 Let's Encrypt is a free, automated, and open certificate authority brought to you by the Internet Security Research Group.
 It basically gives you a free valid SSL/TLS Certificate for your domain name. The certificate is valid for 3 months, and will then have to be renewed.
 
