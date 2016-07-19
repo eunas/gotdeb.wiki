@@ -23,7 +23,7 @@ PHP modules installed
 PHP-FPM 7
 
 - PHP 7 can only be installed on Debian 8
-- The lastest version from "DotDeb":https://www.dotdeb.org/
+- The lastest version from "DotDeb":https://www.dotdeb.org/ will be installed.
 
 HHVM
 
